@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\imyku\\Desktop\\Student\\PR06.4.it\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9AE84782-B0A9-4D35-BF6C-A10B95B78AF3}|PR06.4.it\\PR06.4.it.vcxproj|C:\\Users\\imyku\\Desktop\\Student\\PR06.4.it\\PR06.4.it\\PR06.4.it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9AE84782-B0A9-4D35-BF6C-A10B95B78AF3}|PR06.4.it\\PR06.4.it.vcxproj|solutionrelative:PR06.4.it\\PR06.4.it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|C:\\Users\\imyku\\Desktop\\Student\\PR06.4.it\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|solutionrelative:UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "C:\\Users\\imyku\\Desktop\\Student\\PR06.4.it\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "C:\\Users\\imyku\\Desktop\\Student\\PR06.4.it\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-03T16:53:20.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PR06.4.it.cpp",
+              "DocumentMoniker": "C:\\Users\\imyku\\Desktop\\Student\\PR06.4.it\\PR06.4.it\\PR06.4.it.cpp",
+              "RelativeDocumentMoniker": "PR06.4.it\\PR06.4.it.cpp",
+              "ToolTip": "C:\\Users\\imyku\\Desktop\\Student\\PR06.4.it\\PR06.4.it\\PR06.4.it.cpp",
+              "RelativeToolTip": "PR06.4.it\\PR06.4.it.cpp",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAAAJAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-03T15:49:38.183Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
